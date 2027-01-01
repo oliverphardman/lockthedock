@@ -22,7 +22,7 @@ jobs:
       checks: read
       statuses: read
     steps:
-      - uses: oliverphardman/dependabot-settler@main
+      - uses: oliverphardman/dependabot-settler@7f3abbf7ac863317226e83f73496a767cfd3d1ff # main
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           rebase-token: ${{ secrets.DEPENDABOT_REBASE_TOKEN }}
